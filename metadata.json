@@ -1,0 +1,6 @@
+{
+  "name": "TimberCraft Suite",
+  "description": "Integrated Furniture Manufacturing, Retail Customer & Wholesale Distributor Live Demo Platform with Android Mobile and Desktop Monitor Frames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

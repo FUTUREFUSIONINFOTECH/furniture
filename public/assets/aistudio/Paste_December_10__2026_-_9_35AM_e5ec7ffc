@@ -1,0 +1,972 @@
+# FURNITURE MANUFACTURING & WHOLESALE MANAGEMENT SYSTEM
+## Complete Project Documentation
+
+### 1. Project Overview
+
+The Furniture Manufacturing & Wholesale Management System is an integrated platform designed for furniture manufacturers to manage their manufacturing business, retail customers, distributors, product catalogues, wholesale orders, custom furniture requirements, payments, inventory, production, and deliveries.
+
+The platform supports two primary business models:
+
+1. Customer Retail Sales – Customers purchase furniture products at customer-specific retail prices.
+2. Distributor Wholesale Sales – Distributors purchase furniture products at distributor-specific wholesale prices, generally in bulk quantities.
+
+Both customers and distributors can request customized furniture designs based on their requirements.
+
+The manufacturer manages all products, prices, customer accounts, distributor accounts, orders, production activities, and delivery operations through a centralized Admin Dashboard.
+
+---
+
+### 2. User Roles
+
+The system consists of the following main user roles.
+
+| User Role | Responsibilities |
+|---|---|
+| Super Admin / Manufacturer | Complete business and manufacturing management |
+| Customer | Browse products, customize furniture, purchase and track orders |
+| Distributor | Browse wholesale products, place bulk orders and track orders |
+| Production Team | Manage manufacturing and production status |
+| Warehouse Team | Manage stock, packing and dispatch |
+| Delivery Team | Handle shipments and delivery updates |
+
+---
+
+# 3. MODULE 1 – MANUFACTURER / ADMIN PANEL
+
+The Manufacturer is the primary business owner who controls the entire system.
+
+### 3.1 Manufacturer Registration & Login
+
+- Manufacturer registration and authentication.
+- Company name and business details.
+- Factory address and contact details.
+- GST details.
+- Business logo and company profile.
+- Admin login credentials.
+- Role-based employee access.
+
+### 3.2 Dashboard
+
+The manufacturer dashboard displays the complete business overview.
+
+Dashboard information:
+
+- Total Customers.
+- Total Distributors.
+- Total Products.
+- Active Orders.
+- Customer Orders.
+- Distributor Bulk Orders.
+- Custom Design Requests.
+- Orders Under Manufacturing.
+- Ready for Dispatch.
+- Delivered Orders.
+- Pending Payments.
+- Total Sales Revenue.
+- Inventory Overview.
+
+### 3.3 Product Management
+
+The manufacturer can upload and manage all furniture products.
+
+Product information:
+
+- Product Name.
+- Product Code / SKU.
+- Product Category.
+- Product Subcategory.
+- Product Description.
+- Product Images.
+- Product Videos.
+- Furniture Dimensions (Length, Width, Height).
+- Material Type.
+- Wood Type.
+- Colour Options.
+- Available Finishes.
+- Weight.
+- Assembly Instructions.
+- Warranty Information.
+- Manufacturing Details.
+- Available Stock.
+- Minimum Order Quantity.
+- Product Availability Status.
+
+Example product categories:
+
+- Sofa Sets.
+- Beds.
+- Dining Tables.
+- Chairs.
+- Wardrobes.
+- Office Furniture.
+- TV Units.
+- Kitchen Cabinets.
+- Study Tables.
+- Customized Furniture.
+
+The manufacturer can add, edit, delete, activate and deactivate products.
+
+### 3.4 Separate Pricing Management
+
+The system must support separate pricing for customers and distributors.
+
+Each product will have two different selling prices.
+
+**A. Customer Price (Retail Price)**
+
+- Manufacturer defines the retail selling price.
+- Customers can view only their applicable customer price.
+- Customers can purchase individual products or smaller quantities.
+
+**B. Distributor Price (Wholesale Price)**
+
+- Manufacturer defines a separate wholesale price.
+- Only authorized distributors can view distributor pricing.
+- Wholesale pricing can depend on order quantity.
+- Minimum order quantity can be configured.
+- Special distributor discounts can be applied.
+
+Example:
+
+| Product | Customer Price | Distributor Price |
+|---|---:|---:|
+| Wooden Bed | ₹25,000 | ₹18,000 |
+| Sofa Set | ₹45,000 | ₹32,000 |
+| Dining Table | ₹20,000 | ₹14,000 |
+| Wardrobe | ₹30,000 | ₹22,000 |
+
+Note: These are illustrative prices.
+
+The manufacturer can update both prices independently.
+
+### 3.5 Customer Management
+
+- View registered customers.
+- Approve or reject customer accounts if approval is enabled.
+- View customer profile.
+- Manage customer contact information.
+- View customer order history.
+- View pending and completed payments.
+- View custom design requests.
+- Manage customer-specific discounts.
+- Block or deactivate accounts.
+
+### 3.6 Distributor Management
+
+- Distributor registration and onboarding.
+- Distributor business information.
+- Company name and GST number.
+- Contact details.
+- Business address.
+- Upload business documents.
+- Admin verification and approval.
+- Assign distributor pricing access.
+- Configure minimum bulk order quantities.
+- Assign special wholesale discounts.
+- View distributor order history.
+- Manage distributor credit limits if enabled.
+- Manage payment dues and outstanding balances.
+
+Only approved distributors can access wholesale prices and place distributor orders.
+
+### 3.7 Inventory Management
+
+- Manage raw materials.
+- Manage finished furniture products.
+- Track available stock.
+- Track reserved stock.
+- Manage stock adjustments.
+- Record material consumption.
+- Low-stock notifications.
+- Warehouse-wise stock management.
+- Product stock updates after order dispatch.
+- Track damaged and returned products.
+
+### 3.8 Order Management
+
+The manufacturer can manage two types of orders.
+
+**Customer Orders**
+- View individual customer orders.
+- Confirm or reject orders.
+- Verify payments.
+- Check product availability.
+- Assign manufacturing if required.
+- Update order status.
+- Generate invoices.
+- Manage dispatch and delivery.
+
+**Distributor Bulk Orders**
+- View distributor orders.
+- Check bulk quantities.
+- Verify wholesale pricing.
+- Check stock availability.
+- Confirm bulk orders.
+- Assign production batches.
+- Manage manufacturing completion.
+- Schedule bulk dispatch.
+- Generate wholesale invoices.
+
+### 3.9 Manufacturing / Production Management
+
+The manufacturer can manage production activities for customer and distributor orders.
+
+Production workflow:
+
+1. Order confirmation.
+2. Material availability verification.
+3. Production planning.
+4. Material allocation.
+5. Furniture manufacturing.
+6. Quality inspection.
+7. Final finishing.
+8. Packaging.
+9. Ready for dispatch.
+
+Production status:
+
+- Pending Production.
+- Material Procurement.
+- In Production.
+- Production Completed.
+- Quality Check.
+- Ready for Dispatch.
+
+### 3.10 Delivery Management
+
+- Assign delivery personnel.
+- Select delivery method.
+- Schedule delivery date.
+- Generate dispatch information.
+- Add tracking number.
+- Update delivery status.
+- Confirm successful delivery.
+- Upload proof of delivery.
+- Manage failed delivery attempts.
+
+### 3.11 Payment Management
+
+Supported payment methods:
+
+- Online Payment.
+- Cash on Delivery (COD).
+
+Additional manufacturer-side payment management:
+
+- Payment verification.
+- Advance payment tracking.
+- Partial payment tracking if enabled.
+- Remaining balance tracking.
+- Refund management.
+- Payment history.
+- Invoice generation.
+- GST and tax calculation.
+
+---
+
+# 4. MODULE 2 – CUSTOMER PANEL (RETAIL E-COMMERCE)
+
+Customers can register, log in and purchase furniture directly from the manufacturer.
+
+### 4.1 Customer Registration & Login
+
+- Customer registration.
+- Name.
+- Mobile number.
+- Email address.
+- Password.
+- OTP verification (optional).
+- Login and logout.
+- Forgot password.
+- Profile management.
+- Multiple delivery addresses.
+
+### 4.2 Customer Home Page
+
+After login, customers can view:
+
+- Manufacturer's furniture catalogue.
+- Product categories.
+- Featured products.
+- Latest products.
+- Special offers.
+- Product search.
+- Product filters.
+- Product recommendations.
+
+### 4.3 Product Listing & Details
+
+Customers can browse all active products uploaded by the manufacturer.
+
+Product details include:
+
+- Product images.
+- Product name.
+- Product description.
+- Dimensions.
+- Material details.
+- Available colours.
+- Product specifications.
+- Warranty details.
+- Customer retail price.
+- Stock availability.
+- Estimated delivery information.
+
+Important: Customers must only see customer retail prices. Distributor wholesale prices must never be exposed to customer accounts.
+
+### 4.4 Shopping Cart
+
+Customers can:
+
+- Add products to cart.
+- Increase or decrease quantities.
+- Remove products.
+- View product-wise prices.
+- View subtotal.
+- View applicable discounts.
+- View delivery charges.
+- View tax.
+- View final payable amount.
+
+### 4.5 Wishlist
+
+- Add products to wishlist.
+- Remove products from wishlist.
+- Move wishlist products to cart.
+- View saved furniture products.
+
+### 4.6 Customer Checkout
+
+Checkout procedure:
+
+1. Review shopping cart.
+2. Select delivery address.
+3. Confirm product quantities.
+4. Select delivery option.
+5. Review order summary.
+6. Select payment method.
+7. Place order.
+
+Payment options:
+
+**Option 1: Online Payment**
+- UPI.
+- Debit Card.
+- Credit Card.
+- Net Banking.
+- Supported payment gateway.
+
+**Option 2: Cash on Delivery**
+- Customer places the order without online payment.
+- Order confirmation is generated.
+- Payment is collected at delivery, subject to COD eligibility.
+
+### 4.7 Customer Order Management
+
+Customers can view all their previous and current orders.
+
+Order information:
+
+- Order ID.
+- Order date.
+- Product details.
+- Quantity.
+- Total amount.
+- Payment status.
+- Order status.
+- Delivery address.
+- Tracking information.
+
+### 4.8 Customer Order Tracking
+
+Order tracking stages:
+
+1. Order Placed.
+2. Order Confirmed.
+3. Payment Confirmed / COD.
+4. Processing.
+5. Manufacturing (if required).
+6. Quality Check.
+7. Ready for Dispatch.
+8. Shipped.
+9. Out for Delivery.
+10. Delivered.
+
+Customers can view the latest order status through their account.
+
+### 4.9 Customer Custom Furniture Design
+
+Customers can request furniture designs that are different from the manufacturer's existing catalogue.
+
+Customization options:
+
+- Upload reference furniture images.
+- Upload design drawings.
+- Select furniture type.
+- Enter custom dimensions.
+- Select material.
+- Select wood type.
+- Select colour.
+- Select finishing.
+- Add additional requirements.
+- Specify quantity.
+- Add budget preference.
+- Enter special instructions.
+
+Example:
+
+A customer wants a wooden bed that is not available in the manufacturer's existing catalogue.
+
+The customer can upload a reference image, specify dimensions, select wood type and submit a customization request.
+
+**Custom Design Workflow**
+
+1. Customer submits customization request.
+2. Manufacturer receives the request.
+3. Manufacturer reviews the design.
+4. Manufacturer checks material availability.
+5. Manufacturer calculates estimated cost.
+6. Manufacturer sends quotation.
+7. Customer reviews quotation.
+8. Customer accepts or requests changes.
+9. Advance payment is collected if applicable.
+10. Custom manufacturing begins.
+11. Quality inspection.
+12. Dispatch and delivery.
+
+Customization request statuses:
+
+- Request Submitted.
+- Under Review.
+- Quotation Prepared.
+- Quotation Sent.
+- Revision Requested.
+- Approved by Customer.
+- Advance Payment Pending.
+- Production Started.
+- Completed.
+- Delivered.
+- Rejected / Cancelled.
+
+---
+
+# 5. MODULE 3 – DISTRIBUTOR PANEL (WHOLESALE PORTAL)
+
+The Distributor Panel is designed for business owners who purchase furniture from the manufacturer in wholesale quantities and resell it to their customers.
+
+### 5.1 Distributor Registration & Login
+
+Distributor registration details:
+
+- Business / Company Name.
+- Owner Name.
+- Mobile Number.
+- Email Address.
+- GST Number.
+- Business Address.
+- Business Type.
+- GST Certificate / Business Document.
+- Password.
+
+Distributor onboarding procedure:
+
+1. Distributor registers.
+2. Business details are submitted.
+3. Manufacturer verifies the documents.
+4. Manufacturer approves the distributor.
+5. Distributor receives account access.
+6. Distributor can browse products at wholesale prices.
+
+### 5.2 Distributor Dashboard
+
+Dashboard information:
+
+- Total Orders.
+- Pending Orders.
+- Confirmed Orders.
+- Bulk Orders.
+- Orders Under Manufacturing.
+- Ready for Dispatch.
+- Delivered Orders.
+- Total Purchase Amount.
+- Pending Payments.
+- Outstanding Balance (if credit facility is enabled).
+
+### 5.3 Distributor Product Catalogue
+
+After login, distributors can access all active products uploaded by the manufacturer.
+
+Product information:
+
+- Product images.
+- Product specifications.
+- Product dimensions.
+- Material details.
+- Available colours.
+- Available stock.
+- Wholesale price.
+- Minimum order quantity.
+- Bulk pricing.
+- Special distributor discounts.
+
+Important: Distributors must see wholesale prices instead of customer retail prices.
+
+### 5.4 Distributor Bulk Ordering
+
+Distributors generally purchase products in bulk quantities.
+
+Bulk ordering features:
+
+- Select multiple products.
+- Enter product quantities.
+- Add products to bulk cart.
+- Check minimum order quantities.
+- View wholesale prices.
+- Apply eligible discounts.
+- Calculate bulk order totals.
+- Add delivery address.
+- Submit bulk purchase order.
+
+Example:
+
+| Product | Quantity | Wholesale Price | Total |
+|---|---:|---:|---:|
+| Wooden Bed | 10 | ₹18,000 | ₹1,80,000 |
+| Sofa Set | 5 | ₹32,000 | ₹1,60,000 |
+| Dining Table | 8 | ₹14,000 | ₹1,12,000 |
+
+**Total Bulk Order Value: ₹4,52,000**
+
+Illustrative example only.
+
+### 5.5 Distributor Checkout & Payment
+
+Distributor checkout procedure:
+
+1. Select bulk products.
+2. Confirm quantities.
+3. Verify wholesale pricing.
+4. Select delivery address.
+5. Review bulk order summary.
+6. Select payment option.
+7. Submit order.
+
+Payment options:
+
+- Online Payment.
+- Cash on Delivery (if enabled).
+- Advance Payment.
+- Remaining Balance Payment (if partial payments are enabled).
+- Credit Purchase (only if manufacturer approves credit facility).
+
+### 5.6 Distributor Bulk Order Management
+
+Distributors can:
+
+- View all bulk orders.
+- View order details.
+- Check manufacturing progress.
+- View estimated completion date.
+- Check ready-for-dispatch status.
+- View dispatch information.
+- Track shipment.
+- Download invoices.
+- View payment history.
+- Reorder previous purchases.
+
+### 5.7 Distributor Bulk Order Tracking
+
+Bulk order tracking workflow:
+
+1. Bulk Order Placed.
+2. Order Under Verification.
+3. Order Confirmed.
+4. Payment / Advance Payment Confirmed.
+5. Material Allocation.
+6. Production Started.
+7. Production Completed.
+8. Quality Check.
+9. Ready for Dispatch.
+10. Bulk Shipment Dispatched.
+11. In Transit.
+12. Delivered.
+
+For bulk orders, the manufacturer can dispatch the entire order together or split the delivery into multiple shipments.
+
+Distributors can view shipment-wise tracking details.
+
+### 5.8 Distributor Custom Furniture Design
+
+Distributors can also request customized furniture products based on their business requirements.
+
+Customization features:
+
+- Upload reference design images.
+- Upload CAD drawings or PDF designs.
+- Select furniture category.
+- Specify dimensions.
+- Select material and wood type.
+- Choose colour and finishing.
+- Specify bulk quantity.
+- Add special manufacturing instructions.
+- Request custom branding if supported.
+- Submit quotation request.
+
+Example:
+
+A distributor wants 50 customized office chairs with a specific design and colour for a commercial project.
+
+The distributor can submit the design, specify the quantity and request a wholesale quotation.
+
+**Distributor Customization Workflow**
+
+1. Distributor submits custom design.
+2. Manufacturer reviews the requirements.
+3. Manufacturer checks material availability.
+4. Manufacturer calculates bulk production cost.
+5. Manufacturer prepares wholesale quotation.
+6. Distributor reviews the quotation.
+7. Distributor requests revisions if required.
+8. Distributor approves the quotation.
+9. Advance payment is collected if applicable.
+10. Bulk production starts.
+11. Quality inspection.
+12. Ready for bulk dispatch.
+13. Delivery to distributor.
+
+---
+
+# 6. MODULE 4 – CUSTOM FURNITURE MANAGEMENT
+
+This module handles all customized furniture requirements from both customers and distributors.
+
+### 6.1 Custom Design Request Management
+
+Manufacturer can view all submitted custom requests.
+
+Request details:
+
+- Request ID.
+- Requested By.
+- Customer / Distributor.
+- Reference Images.
+- Uploaded Documents.
+- Furniture Category.
+- Dimensions.
+- Material.
+- Colour.
+- Quantity.
+- Special Instructions.
+- Requested Delivery Date.
+
+### 6.2 Design Review & Quotation
+
+Manufacturer can:
+
+- Review uploaded designs.
+- Add design comments.
+- Request additional information.
+- Upload revised designs.
+- Add manufacturing cost.
+- Add labour cost.
+- Add material cost.
+- Add finishing cost.
+- Add packaging and delivery charges.
+- Add profit margin.
+- Generate quotation.
+- Send quotation to customer or distributor.
+
+### 6.3 Custom Design Approval
+
+Customer or distributor can:
+
+- View quotation.
+- Accept quotation.
+- Reject quotation.
+- Request design changes.
+- Request price revisions.
+- Confirm final design.
+
+After approval, the system creates a confirmed custom order and transfers it to production management.
+
+---
+
+# 7. MODULE 5 – PRODUCTION & MANUFACTURING MANAGEMENT
+
+The manufacturer manages the actual manufacturing process.
+
+### 7.1 Production Planning
+
+- View confirmed orders.
+- Separate customer and distributor orders.
+- Prioritize production.
+- Allocate raw materials.
+- Assign production workers.
+- Set production start date.
+- Set expected completion date.
+- Manage production batches.
+
+### 7.2 Production Status
+
+- Pending.
+- Material Procurement.
+- Material Ready.
+- Production Started.
+- Production In Progress.
+- Production Completed.
+- Quality Check.
+- Quality Approved.
+- Ready for Packaging.
+- Ready for Dispatch.
+
+### 7.3 Quality Control
+
+- Product dimension verification.
+- Material quality inspection.
+- Finishing inspection.
+- Colour verification.
+- Structural quality inspection.
+- Final product approval.
+- Upload quality inspection images.
+
+### 7.4 Packaging & Dispatch
+
+- Packaging management.
+- Product quantity verification.
+- Assign shipment.
+- Generate dispatch note.
+- Generate invoice.
+- Add tracking number.
+- Update dispatch date.
+
+---
+
+# 8. MODULE 6 – DELIVERY & LOGISTICS MANAGEMENT
+
+The system supports both individual customer deliveries and distributor bulk shipments.
+
+### Customer Delivery
+
+- Assign delivery personnel.
+- Schedule delivery.
+- Update shipment status.
+- Customer delivery confirmation.
+- Proof of delivery.
+
+### Distributor Delivery
+
+- Bulk shipment planning.
+- Vehicle / transport details.
+- Shipment-wise product quantities.
+- Transporter details.
+- Tracking information.
+- Delivery confirmation.
+- Partial shipment management.
+
+### Delivery Status
+
+- Pending Dispatch.
+- Ready for Dispatch.
+- Dispatched.
+- In Transit.
+- Out for Delivery.
+- Delivered.
+- Delivery Failed.
+- Returned.
+
+---
+
+# 9. MODULE 7 – INVOICE & FINANCIAL MANAGEMENT
+
+### Invoice Management
+
+- Customer retail invoices.
+- Distributor wholesale invoices.
+- Custom furniture quotations.
+- Custom order invoices.
+- GST calculation.
+- Discount calculation.
+- Delivery charges.
+- Payment receipts.
+- Credit notes where applicable.
+
+### Financial Reports
+
+- Daily sales.
+- Monthly sales.
+- Customer-wise sales.
+- Distributor-wise sales.
+- Product-wise sales.
+- Wholesale revenue.
+- Retail revenue.
+- Pending payments.
+- Outstanding distributor balances.
+- Tax reports.
+
+---
+
+# 10. MODULE 8 – NOTIFICATIONS
+
+Automatic notifications through supported channels such as in-app notifications, email and SMS.
+
+Customer notifications:
+
+- Registration successful.
+- Order placed.
+- Order confirmed.
+- Payment successful.
+- Manufacturing started.
+- Order ready for dispatch.
+- Order shipped.
+- Out for delivery.
+- Order delivered.
+- Custom quotation received.
+
+Distributor notifications:
+
+- Account approved.
+- Wholesale order confirmed.
+- Bulk production started.
+- Production completed.
+- Bulk order ready for dispatch.
+- Shipment dispatched.
+- Delivery completed.
+- Payment reminder.
+- Custom quotation received.
+
+Manufacturer notifications:
+
+- New customer registration.
+- New distributor registration.
+- New customer order.
+- New distributor bulk order.
+- New custom design request.
+- Payment received.
+- Low stock alert.
+- Production delay alert.
+
+---
+
+# 11. MODULE 9 – REPORTS & ANALYTICS
+
+Manufacturer can generate reports for:
+
+- Total customers.
+- Total distributors.
+- Total product sales.
+- Customer order reports.
+- Distributor bulk order reports.
+- Custom design reports.
+- Production reports.
+- Inventory reports.
+- Delivery reports.
+- Payment reports.
+- Revenue reports.
+- Profit and cost analysis.
+
+Filters:
+
+- Date range.
+- Customer.
+- Distributor.
+- Product.
+- Category.
+- Order status.
+- Payment status.
+
+Reports can be exported as PDF or Excel.
+
+---
+
+# 12. COMPLETE BUSINESS WORKFLOW
+
+## A. Customer Retail Purchase Workflow
+
+Customer Registration → Login → Browse Products → View Customer Price → Add to Cart → Checkout → Select Delivery Address → Online Payment / COD → Order Confirmation → Manufacturing / Stock Allocation → Quality Check → Ready for Dispatch → Shipment → Tracking → Home Delivery → Order Completed.
+
+## B. Distributor Wholesale Purchase Workflow
+
+Distributor Registration → Business Verification → Approval → Login → Browse Products → View Wholesale Price → Select Bulk Quantities → Bulk Cart → Checkout → Payment / Approved Credit Option → Order Confirmation → Bulk Production / Stock Allocation → Quality Check → Ready for Dispatch → Bulk Shipment → Tracking → Distributor Delivery → Order Completed.
+
+## C. Customer Custom Furniture Workflow
+
+Customer Login → Select Custom Furniture → Upload Reference Image → Enter Dimensions → Select Material and Colour → Submit Request → Manufacturer Review → Quotation → Customer Approval → Advance Payment (if applicable) → Production → Quality Check → Dispatch → Home Delivery.
+
+## D. Distributor Custom Furniture Workflow
+
+Distributor Login → Submit Custom Design → Upload Drawings → Specify Bulk Quantity → Manufacturer Review → Bulk Quotation → Distributor Approval → Advance Payment (if applicable) → Bulk Manufacturing → Quality Inspection → Ready for Dispatch → Bulk Shipment → Distributor Delivery.
+
+---
+
+# 13. IMPORTANT BUSINESS RULES
+
+1. The manufacturer controls all product information.
+2. Customer and distributor accounts must have separate pricing visibility.
+3. Customers must not access distributor wholesale prices.
+4. Distributors must not access internal manufacturing costs or confidential business information.
+5. Only approved distributors can place wholesale orders.
+6. Minimum bulk order quantities are configurable by the manufacturer.
+7. Custom furniture orders require manufacturer review and quotation approval.
+8. Production begins only after the required order and payment approvals.
+9. COD is subject to manufacturer-defined eligibility.
+10. Orders can be split into multiple shipments.
+11. Customers and distributors can track their own orders.
+12. Inventory must be updated based on stock reservation, consumption, dispatch and returns.
+13. All important order and payment changes must be recorded.
+14. Manufacturer can enable or disable payment methods.
+15. Customer and distributor pricing must be controlled securely from the backend.
+
+---
+
+# 14. SUGGESTED TECHNOLOGY STACK
+
+| Layer | Technology |
+|---|---|
+| Customer Website | React.js / Next.js |
+| Distributor Website | React.js / Next.js |
+| Admin Dashboard | React.js |
+| Mobile Applications | React Native (TypeScript) |
+| Backend | Node.js + Express.js |
+| Database | MongoDB |
+| Authentication | JWT / OTP |
+| Online Payment | Razorpay / Supported Payment Gateway |
+| Image & Document Storage | Cloudinary / AWS S3 |
+| Notifications | Firebase Cloud Messaging |
+| Hosting | AWS / VPS / Cloud Hosting |
+| Version Control | Git & GitHub |
+
+---
+
+# 15. APPLICATION STRUCTURE
+
+The proposed platform can consist of:
+
+1. Manufacturer Admin Website.
+2. Customer E-commerce Website.
+3. Distributor Wholesale Website.
+4. Customer Mobile Application.
+5. Distributor Mobile Application.
+6. Production and Warehouse Management Interface.
+
+The applications can use a centralized backend and database with role-based access control.
+
+---
+
+# 16. EXPECTED PROJECT OUTCOME
+
+The Furniture Manufacturing & Wholesale Management System will provide a single platform for managing the manufacturer's complete business operations.
+
+It will enable:
+
+- Direct retail sales to customers.
+- Wholesale furniture sales to distributors.
+- Separate customer and distributor pricing.
+- Individual and bulk order management.
+- Custom furniture design requests.
+- Manufacturing and production tracking.
+- Inventory and warehouse management.
+- Online payments and Cash on Delivery.
+- Order tracking and home delivery.
+- Wholesale invoicing and financial reporting.
+
+The platform aims to simplify furniture manufacturing operations, improve order management, expand retail and wholesale sales, and provide a seamless purchasing experience for both customers and distributors.

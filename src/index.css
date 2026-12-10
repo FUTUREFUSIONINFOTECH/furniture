@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  --app-primary: #9a5b25;
+  --app-primary-hover: #7c471b;
+  --app-primary-soft: #fdf5ed;
+  --app-primary-border: #f0d7be;
+  --app-primary-contrast: #ffffff;
+  --app-accent-dark: #4e2b0d;
+  --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom thin scrollbar inside device frames */
+.device-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.device-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.device-scroll::-webkit-scrollbar-thumb {
+  background: rgba(120, 113, 108, 0.28);
+  border-radius: 9999px;
+}
+
+.device-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 113, 108, 0.48);
+}
+
+/* Dynamic Theme Utility Classes */
+.bg-theme-primary {
+  background-color: var(--app-primary);
+  color: var(--app-primary-contrast);
+}
+
+.bg-theme-primary-hover:hover {
+  background-color: var(--app-primary-hover);
+}
+
+.bg-theme-soft {
+  background-color: var(--app-primary-soft);
+}
+
+.text-theme-primary {
+  color: var(--app-primary);
+}
+
+.text-theme-dark {
+  color: var(--app-accent-dark);
+}
+
+.border-theme-primary {
+  border-color: var(--app-primary);
+}
+
+.border-theme-soft {
+  border-color: var(--app-primary-border);
+}
+
+.ring-theme-primary:focus-visible {
+  outline: 2px solid var(--app-primary);
+  outline-offset: 2px;
+}
