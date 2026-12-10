@@ -11,21 +11,18 @@ const __dirname = path.dirname(__filename);
 
 export default defineConfig(() => {
   return {
-    base: './furniture/',
+    base: '/furniture/',
 
     plugins: [
       react(),
       tailwindcss(),
 
-      // Do not remove: Copies src/assets into dist/
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
 
         closeBundle(error?: Error): void {
-          if (error) {
-            return;
-          }
+          if (error) return;
 
           const distDir = path.resolve(__dirname, 'dist');
           const srcAssets = path.resolve(__dirname, 'src/assets');
@@ -49,8 +46,7 @@ export default defineConfig(() => {
 
     server: {
       hmr: process.env.DISABLE_HMR !== 'true',
-      watch:
-        process.env.DISABLE_HMR === 'true' ? null : {},
+      watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
   };
 });
