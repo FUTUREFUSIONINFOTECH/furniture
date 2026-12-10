@@ -15,12 +15,12 @@ const DemoWorkspace: React.FC = () => {
   const { activeRole, deviceMode, toastMessage } = useDemoStore();
 
   return (
-    <div className="min-h-screen bg-stone-100 flex flex-col">
+    <div className="min-h-screen bg-stone-100 flex flex-col overflow-x-hidden">
       <DemoStudioHeader />
 
-      <main className="flex-1 w-full max-w-[1620px] mx-auto px-4 lg:px-6 py-6 flex flex-col items-center justify-start">
+      <main className="flex-1 w-full max-w-[1620px] mx-auto px-3 sm:px-4 lg:px-6 py-6 flex flex-col items-center justify-start min-w-0">
         {activeRole === 'customer' && (
-          <div className="w-full flex flex-col xl:flex-row items-center xl:items-start justify-center gap-8">
+          <div className="w-full min-w-0 flex flex-col xl:flex-row items-center xl:items-start justify-center gap-8">
             {(deviceMode === 'android' || deviceMode === 'both') && (
               <AndroidPhoneFrame title="Customer Retail">
                 <CustomerPortal surface="mobile" />
@@ -39,7 +39,7 @@ const DemoWorkspace: React.FC = () => {
         )}
 
         {activeRole === 'distributor' && (
-          <div className="w-full flex flex-col xl:flex-row items-center xl:items-start justify-center gap-8">
+          <div className="w-full min-w-0 flex flex-col xl:flex-row items-center xl:items-start justify-center gap-8">
             {(deviceMode === 'android' || deviceMode === 'both') && (
               <AndroidPhoneFrame title="Distributor Wholesale">
                 <DistributorPortal surface="mobile" />

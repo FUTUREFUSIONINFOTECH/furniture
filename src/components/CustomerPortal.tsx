@@ -316,10 +316,10 @@ export const CustomerPortal: React.FC<CustomerPortalProps> = ({ surface }) => {
           </div>
         </header>
       ) : (
-        <header className="h-16 px-8 bg-white border-b border-stone-200 flex items-center justify-between gap-6 shrink-0">
+        <header className="min-h-14 px-4 lg:px-6 py-2 bg-white border-b border-stone-200 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
           <button
             onClick={() => setTab('home')}
-            className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 cursor-pointer"
+            className="flex items-center gap-2 text-left whitespace-nowrap shrink-0 cursor-pointer"
           >
             <span
               className="w-8 h-8 rounded-xl flex items-center justify-center text-white text-xs font-bold shadow-xs"
@@ -327,12 +327,12 @@ export const CustomerPortal: React.FC<CustomerPortalProps> = ({ surface }) => {
             >
               TC
             </span>
-            <span className="text-base font-bold tracking-tight text-stone-900">
+            <span className="text-sm lg:text-base font-bold tracking-tight text-stone-900">
               TimberCraft Studio
             </span>
           </button>
 
-          <nav className="flex items-center gap-6 text-sm font-medium text-stone-600">
+          <nav className="flex flex-wrap items-center gap-4 text-xs lg:text-sm font-medium text-stone-600">
             {[
               { id: 'home', label: 'Showroom' },
               { id: 'catalog', label: 'Collection' },
@@ -353,11 +353,11 @@ export const CustomerPortal: React.FC<CustomerPortalProps> = ({ surface }) => {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
             <select
               value={customer.id}
               onChange={(e) => setActiveCustomerId(e.target.value)}
-              className="text-xs bg-stone-50 border border-stone-200 rounded-xl px-2.5 py-1.5 text-stone-700"
+              className="text-xs bg-stone-50 border border-stone-200 rounded-xl px-2 py-1.5 text-stone-700 max-w-[155px]"
               aria-label="Active demo customer"
             >
               {customers.map((c) => (
@@ -376,7 +376,7 @@ export const CustomerPortal: React.FC<CustomerPortalProps> = ({ surface }) => {
             </button>
             <button
               onClick={() => setTab('cart')}
-              className="px-4 py-2 rounded-xl text-xs font-semibold bg-theme-primary bg-theme-primary-hover inline-flex items-center gap-2 cursor-pointer whitespace-nowrap shrink-0 shadow-xs"
+              className="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-theme-primary bg-theme-primary-hover inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0 shadow-xs"
             >
               <ShoppingBag className="w-3.5 h-3.5" />
               <span>Bag ({cartCount})</span>

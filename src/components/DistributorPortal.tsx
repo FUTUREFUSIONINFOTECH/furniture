@@ -272,20 +272,20 @@ export const DistributorPortal: React.FC<DistributorPortalProps> = ({ surface })
           </div>
         </header>
       ) : (
-        <header className="h-16 px-8 bg-white border-b border-stone-200 flex items-center justify-between gap-5 shrink-0">
-          <div className="flex items-center gap-2.5 shrink-0">
+        <header className="min-h-14 px-4 lg:px-6 py-2 bg-white border-b border-stone-200 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
+          <div className="flex items-center gap-2 shrink-0">
             <span
               className="w-8 h-8 rounded-xl flex items-center justify-center text-white text-xs font-bold shadow-xs"
               style={{ backgroundColor: 'var(--app-primary)' }}
             >
               B2B
             </span>
-            <span className="text-base font-bold tracking-tight text-stone-900 whitespace-nowrap">
+            <span className="text-sm lg:text-base font-bold tracking-tight text-stone-900 whitespace-nowrap">
               TimberCraft Wholesale
             </span>
           </div>
 
-          <nav className="flex items-center gap-5 text-sm font-medium text-stone-600">
+          <nav className="flex flex-wrap items-center gap-3.5 text-xs lg:text-sm font-medium text-stone-600">
             {[
               { id: 'overview', label: 'Dashboard' },
               { id: 'catalog', label: 'Wholesale Catalog' },
@@ -311,7 +311,7 @@ export const DistributorPortal: React.FC<DistributorPortalProps> = ({ surface })
             <select
               value={distributor.id}
               onChange={(e) => setActiveDistributorId(e.target.value)}
-              className="text-xs bg-stone-50 border border-stone-200 rounded-xl px-2.5 py-1.5 text-stone-700 max-w-[180px]"
+              className="text-xs bg-stone-50 border border-stone-200 rounded-xl px-2 py-1.5 text-stone-700 max-w-[145px]"
               aria-label="Switch demo distributor"
             >
               {distributors.map((d) => (
@@ -330,10 +330,10 @@ export const DistributorPortal: React.FC<DistributorPortalProps> = ({ surface })
             </button>
             <button
               onClick={() => setTab('cart')}
-              className="px-3.5 py-2 rounded-xl text-xs font-semibold bg-theme-primary bg-theme-primary-hover inline-flex items-center gap-2 cursor-pointer whitespace-nowrap shadow-xs"
+              className="px-3 py-1.5 rounded-xl text-xs font-semibold bg-theme-primary bg-theme-primary-hover inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap shadow-xs"
             >
               <ShoppingCart className="w-3.5 h-3.5" />
-              <span>Cart ({totalBulkUnits} pcs)</span>
+              <span>Cart ({totalBulkUnits})</span>
             </button>
           </div>
         </header>
